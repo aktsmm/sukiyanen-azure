@@ -8,16 +8,17 @@
 
 | # | 回 | 開催日 | テーマ | 申し込み |
 |---|---|---|---|---|
-| 1 | #45 | 2026-12-25（金） | 2026 年 年忘れ号：クリスマスパーティー LT 忘年会 | <https://aka.ms/SukiyanenAzure202612> |
+| 1 | #46 | 2027-01-29（金） | 新春 GitHub × AI 号：こだわり派が語る、Copilot の“ほんまのところ” | <https://aka.ms/SukiyanenAzure202701> |
 
-次回は #45（12 月 25 日）です。登録締切は **12 月 21 日（月）18:00**（今回のみ前倒し）。開催内容や受付状況は、各申し込みページでご確認ください。
+次回は #46（1 月 29 日）です。登録締切は **1 月 26 日（火）18:00**。開催内容や受付状況は、各申し込みページでご確認ください。
 
-登壇のエントリーは <https://aka.ms/SukiyanenSpeaker> から受け付けています。[#45 の LT 大会](https://sukiyanenazure.connpass.com/event/411185/)の事前 LT 枠は埋まっていますので、別の回の登壇や今後の募集についてご相談ください。
+登壇のエントリーは <https://aka.ms/SukiyanenSpeaker> から受け付けています。
 
 ## 2026 年
 
 | 回  | 開催    | テーマ                       | 申し込みページ                        |
 | --- | ------- | ---------------------------- | ------------------------------------- |
+| #45 | 2026-12 | クリスマス LT 忘年会        | <https://aka.ms/SukiyanenAzure202612> |
 | #44 | 2026-11 | AI とデータ、守りながらどう活かすん？ | <https://aka.ms/SukiyanenAzure202611> |
 | #43 | 2026-10 | Azure の設計・統制・運用、AI でどう変わるん？ | <https://aka.ms/SukiyanenAzure202610> |
 | #42 | 2026-09 | レゾナック × MVP × Microsoft | <https://aka.ms/SukiyanenAzure202609> |
@@ -49,6 +50,17 @@
 ## 公開されている登壇資料
 
 登壇者ご本人が公開されている資料へのリンクです。掲載の可否は各登壇者の意向に沿っています。
+
+### #45（2026-12）2026 年 年忘れ号：クリスマスパーティー LT 忘年会
+
+- [Azure 運用 9 ヶ月目の雑兵録](https://www.docswell.com/s/4231810937/ZGNR44-2026-12-25-093058) — エンライズソリューション株式会社 大貫朋輝
+- [Azure OpenAI Decisions API を活用した AI-OCR の精度向上施策](https://speakerdeck.com/headwaters/azure-openai-decisions-api-o-katsuyou-shita-ai-ocr-no-seido-koujou-shisaku) — HWS 竹川
+- [2026 年の Azure 開発はどう変わったのか](https://speakerdeck.com/kkamegawa/how-does-changes-dev-style-2026) — Microsoft MVP / かめがわ
+- [いいぞ！すごいぞ！Azure Resource Manager MCP](https://www.docswell.com/s/iboy/527XG9-sukiyanen45) — あいぼーい
+- [AI サンタに気を付けろ！？年末の大掃除！Copilot に「見ちゃいけないファイル」を配らせないためのラベリング術](https://www.docswell.com/s/5500357107/KGNRY4-2026-12-25-132903) — Mizuki Toshimitsu
+- [AI に仕事を奪われたい！](https://www.docswell.com/s/tushigami/5DMLVW-2026-12-24-131632) — MS 牛上
+- [Ignite 2026 インフラ関連アップデート振り返り](https://www.docswell.com/s/6258098609/KY8P69-2026-12-25-000000) — 株式会社NTTデータ先端技術 原田 幸太郎
+- [Azure Virtual WAN トラブル事例 “セキュリティ保護付き仮想ハブ” 機能に気をつけろ!!](https://www.docswell.com/s/5592427366/ZR8N7N-2026-12-25-095731) — Kazuki Masuda
 
 ### #44（2026-11）AI とデータ、守りながらどう活かすん？
 
