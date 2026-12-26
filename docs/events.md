@@ -54,11 +54,14 @@
 ### #45（2026-12）2026 年 年忘れ号：クリスマスパーティー LT 忘年会
 
 - [Azure 運用 9 ヶ月目の雑兵録](https://www.docswell.com/s/4231810937/ZGNR44-2026-12-25-093058) — エンライズソリューション株式会社 大貫朋輝
+- [Hybrid Join と Profile と私【公開前版】](https://www.docswell.com/s/projectEE/KVJGE2-2026-12-25-084520) — 教育機関の共用 PC 環境管理 トルねこ
 - [Azure OpenAI Decisions API を活用した AI-OCR の精度向上施策](https://speakerdeck.com/headwaters/azure-openai-decisions-api-o-katsuyou-shita-ai-ocr-no-seido-koujou-shisaku) — HWS 竹川
+- [AVD の本を書こうと思ったら、売れないと言われた話（ドラフト版）](https://www.docswell.com/s/carol0226/527XY1-2026-12-24-134649) — Microsoft MVP / のぐち
 - [2026 年の Azure 開発はどう変わったのか](https://speakerdeck.com/kkamegawa/how-does-changes-dev-style-2026) — Microsoft MVP / かめがわ
 - [いいぞ！すごいぞ！Azure Resource Manager MCP](https://www.docswell.com/s/iboy/527XG9-sukiyanen45) — あいぼーい
 - [AI サンタに気を付けろ！？年末の大掃除！Copilot に「見ちゃいけないファイル」を配らせないためのラベリング術](https://www.docswell.com/s/5500357107/KGNRY4-2026-12-25-132903) — Mizuki Toshimitsu
 - [AI に仕事を奪われたい！](https://www.docswell.com/s/tushigami/5DMLVW-2026-12-24-131632) — MS 牛上
+- [GitHub をご安全に](https://speakerdeck.com/hutegmin/github-o-goanzen-ni-2026-toshi-no-torikumi) — めぐみ
 - [Ignite 2026 インフラ関連アップデート振り返り](https://www.docswell.com/s/6258098609/KY8P69-2026-12-25-000000) — 株式会社NTTデータ先端技術 原田 幸太郎
 - [Azure Virtual WAN トラブル事例 “セキュリティ保護付き仮想ハブ” 機能に気をつけろ!!](https://www.docswell.com/s/5592427366/ZR8N7N-2026-12-25-095731) — Kazuki Masuda
 
